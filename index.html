@@ -65,7 +65,7 @@
 
         <button type="button"
           class="w-full bg-stone-700 text-white py-2 rounded-lg hover:bg-stone-800 transition font-medium" onclick="
-            if ($('#username').val().toLowerCase() === 'ramla adnan' || new URLSearchParams(window.location.search).get('verified')?.toLowerCase() === 'true') {
+            if ($('#username').val().toLowerCase() === 'ramla adnan' || $('#username').val().toLowerCase() === 'ramla' || new URLSearchParams(window.location.search).get('verified')?.toLowerCase() === 'true') {
               $('#view-auth').fadeOut();
               $('#view-home').fadeIn();
               onAuthorized();
